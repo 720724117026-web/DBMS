@@ -1,0 +1,5 @@
+SELECT meter_number FROM meter;
+SELECT * From building_type ORDER BY name ASC;
+SELECT * FROM building ORDER BY owner_name ASC;
+SELECT* FROM electricity_reading ORDER BY total_units DESC;
+SELECT total_units, payable_amount, fine_amount FROM bill ORDER BY total_units DESC;
